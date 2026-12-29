@@ -1,6 +1,6 @@
 // Alle Texte (DE / 简体中文) an einer Stelle. Das Deutsche steht zusätzlich im HTML (für Suchmaschinen und ohne JavaScript).
 // Kontaktdaten und Öffnungszeiten: hier ersetzen.
-const CONTACT = { phone: "+4915251574920", email: "tongjuanliu@gmail.com", whatsapp: "4915251574920" };
+const CONTACT = { phone: "+4915251574920", email: "info@tongjuanmassage.de", whatsapp: "4915251574920" };
 // Öffnungszeiten je Wochentag (0 = Sonntag) als Liste von Zeitfenstern, Stunden als Dezimalzahl. Fehlender Tag = geschlossen.
 const HOURS = { 1: [[17, 20]], 2: [[17, 20]], 3: [[9, 15], [17, 20]], 4: [[9, 15], [17, 20]], 5: [[9, 15], [17, 20]] };
 
